@@ -1,0 +1,12 @@
+{
+  "name": "liquid-glass",
+  "owner": {
+    "name": "SinanMakani"
+  },
+  "plugins": [
+    {
+      "name": "liquid-glass",
+      "source": "./"
+    }
+  ]
+}
