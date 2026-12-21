@@ -30,3 +30,7 @@ In the desktop app: click **+** next to the prompt box, then **Plugins**, **Add 
 | `/glass chassis` | Switches to Chassis |
 
 Your choice is remembered for new sessions. Both looks are dark.
+
+## License
+
+[MIT](LICENSE)
